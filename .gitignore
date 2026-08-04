@@ -20,6 +20,10 @@ dist/
 /artifacts/
 /mlruns/
 /mlartifacts/
+# stray local MLflow SQLite store: appears if MLflow is run from the repo root with a relative
+# sqlite:///mlflow.db URI (e.g. a bare `mlflow ui`, or a script run before MLFLOW_TRACKING_URI is
+# set). The real local store lives in the docker `mlflow-db` volume served at :5000, never here.
+/mlflow.db
 # Ultralytics train outputs + auto-downloaded pretrained weights (a training-smoke run drops
 # these in the CWD; the real weights are logged to MLflow/S3, never committed).
 /runs/
